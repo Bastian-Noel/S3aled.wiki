@@ -32,7 +32,7 @@ Un problème se ferme quand il est réglé, une demande quand vous y répondez. 
 
 ![Chaque limite dans la précédente](https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/docs/assets/fr/limits.svg)
 
-À quatre endroits, du plus large au plus précis : le service, le profil, le compte, l'envoi. Le plus précis gagne, sans jamais dépasser celui du dessus.
+À quatre endroits, du plus large au plus précis : le service, le profil, le compte, l'envoi. Le plus précis gagne, sans jamais dépasser le service.
 
 Chacun peut demander plus, si son profil le permet. Vous répondez dans **Demandes de limites**.
 
