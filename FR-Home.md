@@ -11,6 +11,14 @@
 | **Comprendre avant de choisir** | [Fonctionnement](FR-Fonctionnement) · [Sécurité](FR-S%C3%A9curit%C3%A9) · [Licence](https://github.com/Bastian-Noel/S3aled/blob/main/LICENSE-EXCEPTIONS.md) |
 | **Régler un problème** | [Questions](FR-Questions) |
 
+## Près de 150 réglages, rien à programmer
+
+[![Près de 150 réglages, rien à programmer](https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/docs/assets/fr/settings-hero.svg)](FR-R%C3%A9glages)
+
+Des règles par équipe, des automatisations, des fichiers rangés au bon endroit, la connexion avec le compte de l'entreprise. La liste complète est publique : comparez.
+
+**[Voir les réglages](FR-R%C3%A9glages)** · **[La liste complète](FR-Tous-les-r%C3%A9glages)** · **[Les automatisations](FR-Automatisations)**
+
 ## Tenir un service
 
 | Étape | Page |

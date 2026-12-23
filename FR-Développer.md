@@ -73,6 +73,8 @@ node scripts/visuals/build.mjs
 
 L'apparence suit la [charte graphique](Project-Design-charter).
 
+La page [Tous les réglages](FR-Tous-les-r%C3%A9glages) vient du catalogue de l'application. Après avoir ajouté un réglage : `node scripts/settings-list.mjs`.
+
 ## Publier une version
 
 1. Complétez la version dans `CHANGELOG.md`, avec sa date.

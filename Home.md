@@ -11,6 +11,14 @@
 | **Understand before choosing** | [How it works](How-it-works) · [Security](Security) · [Licence](https://github.com/Bastian-Noel/S3aled/blob/main/LICENSE-EXCEPTIONS.md) |
 | **Solve a problem** | [Questions](Questions) |
 
+## Nearly 150 settings, nothing to code
+
+[![Nearly 150 settings, nothing to code](https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/docs/assets/en/settings-hero.svg)](Settings)
+
+Rules for each team, automations, files sent to the right storage, sign-in with the company account. The full list is public: compare.
+
+**[See the settings](Settings)** · **[The full list](All-settings)** · **[Automations](Automations)**
+
 ## Run a service
 
 | Step | Page |
