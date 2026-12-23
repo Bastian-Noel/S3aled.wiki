@@ -1,0 +1,33 @@
+### English
+
+- [Documentation](Home)
+- [Install S3aled](Install-S3aled)
+- [Settings](Settings)
+- [Storage](Storage)
+- [E-mail](E-mail)
+- [Accounts](Accounts)
+- [Send and receive](Send-and-receive)
+- [Administration](Administration)
+- [Update, back up, move](Update-back-up-move)
+- [Legal pages and personal data](Legal-pages-and-personal-data)
+- [How it works](How-it-works)
+- [Security](Security)
+- [Questions](Questions)
+- [Develop](Develop)
+
+### Français
+
+- [Documentation](FR-Home)
+- [Installer S3aled](FR-Installer-S3aled)
+- [Réglages](FR-R%C3%A9glages)
+- [Stockage](FR-Stockage)
+- [E-mails](FR-E-mails)
+- [Comptes](FR-Comptes)
+- [Envoyer et recevoir](FR-Envoyer-et-recevoir)
+- [Administration](FR-Administration)
+- [Mettre à jour, sauvegarder, déplacer](FR-Mettre-%C3%A0-jour-sauvegarder-d%C3%A9placer)
+- [Pages légales et données personnelles](FR-Pages-l%C3%A9gales-et-donn%C3%A9es-personnelles)
+- [Fonctionnement](FR-Fonctionnement)
+- [Sécurité](FR-S%C3%A9curit%C3%A9)
+- [Questions](FR-Questions)
+- [Développer](FR-D%C3%A9velopper)
